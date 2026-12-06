@@ -2,6 +2,7 @@
 
 > Building deterministically verifiable AI systems and bounded-autonomy agent ecosystems — bridging formal mathematics, hardware physics, and ROI-driven enterprise and public-sector transformation.
 
+<img width="3600" height="2520" alt="Для гит хаба" src="https://github.com/user-attachments/assets/e975d145-72d1-447a-b1fd-7d150baa1f48" />
 
 
 ---
