@@ -1,4 +1,4 @@
-# Nikita Smykov
+
 **AI Systems Engineer · Researcher · Founder**
 
 > Building deterministically verifiable AI systems and bounded-autonomy agent ecosystems — bridging formal mathematics, hardware physics, and ROI-driven enterprise and public-sector transformation.
