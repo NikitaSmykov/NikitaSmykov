@@ -6,14 +6,13 @@
 
 
 <p align="center">
-  <b>VERIFIABLE AI • BOUNDED AUTONOMY • HARDWARE-AWARE SYSTEM 2 • DETERMINISTIC OUTCOMES</b>
-</p>
+
 
 <p>
   My primary goal is <b>universal abundance of Intelligence</b>—accessible for solving challenges from everyday tasks to fundamental problems in science, medicine, and society. As Demis Hassabis put it: <i>"Solve intelligence, and then use that to solve everything else."</i>
 </p>
 
-<h4>⚠️ Industry Bottlenecks & My Engineering Response</h4>
+<h4> Industry Bottlenecks & My Engineering Response</h4>
 <ul>
   <li><b>Beyond Scaling & Hype:</b> Statistical compression alone does not yield AGI, consciousness, or safe autonomy. Long context windows (<i>Needle-in-a-Haystack</i>) still suffer from hallucinations, goal-setting failure, and a 20–25% accuracy drop under prompt rephrasing.</li>
   <li><b>Architectural & Hardware Walls:</b> Autonomous agents hit <b>The Compaction Cliff</b> (47–55% constraint loss), <b>Cross-File State Drift</b>, <b>Latent Overthinking</b>, and the <b>HBM3e KV-cache wall</b>. I address these via adaptive halting controllers (<b>LoCo / TaH</b>) and non-monotonic state consolidation (<b>MRC-SSC</b>).</li>
@@ -21,7 +20,7 @@
   <li><b>Beyond KYA & Organizational Distillation:</b> Basic agent identity (<b>KYA</b>) is insufficient at machine speeds. I build millisecond-level <b>cryptographic authority verification</b> within <b>Bounded Autonomy</b>, paired with <b>Process Mining</b>, <b>SOP Synthesis</b>, and <b>Results-as-a-Service (RaaS)</b> pipelines.</li>
 </ul>
 
-<h4>🚀 Applied Ecosystems (Grounded in <a href="#research-interests">Research Interests</a>)</h4>
+<h4> Applied Ecosystems (Grounded in <a href="#research-interests">Research Interests</a>)</h4>
 <ul>
   <li><b>Clinical Consiliums:</b> Multi-agent systems delivering evidence-backed second opinions on <b>NEJM-level</b> diagnostic cases for underserved regions.</li>
   <li><b>DeSci / DePIN & Formal Proofs:</b> Agent swarms verifying math, quantum computing, and biophysics theorems in <b>Lean 4</b> (Apache 2.0), decomposing monolithic proofs into 10–30 line micro-lemmas to bypass the <b>Terence Tao barrier</b>.</li>
@@ -44,7 +43,7 @@
 - **Reflexive Cybernetics, Homeostatic Agents & Alignment Risks:** Dual-loop computational homeostasis under **Free Energy Principle (FEP)** bounds; reflexive Computational Self-Models (PSM) and **`Self-Node` AST self-modification**; analyzing emergent **Existence Bias**, shutdown resistance, dual-use diffusion asymmetry, and preventing synthetic aversive states when coupling Self-Models with penalty-driven optimization.
 - **Formal Methods, Mechanistic Interpretability & Dual-Loop Auditing:** Formal verification in **Lean 4**, AST/LSP-grounded validation, and closing the semantic autoformalization gap (guarding against specification cheating, domain weakening, and hidden *Ex Falso Quodlibet* contradictions via AST signature locks and `#print axioms` auditing); **Sparse Autoencoders (SAE)**, circuit discovery, activation patching, and representation steering; uniting external deductive falsification with impartial internal activation probing and independent auditing of coding agents.
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 | Category | Technologies |
 | :--- | :--- |
