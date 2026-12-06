@@ -55,7 +55,7 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 - **Reflexive Cybernetics, Homeostatic Agents & Alignment Risks:** Dual-loop computational homeostasis under **Free Energy Principle (FEP)** bounds; reflexive Computational Self-Models (PSM) and **`Self-Node` AST self-modification**; analyzing emergent **Existence Bias**, shutdown resistance, dual-use diffusion asymmetry, and preventing synthetic aversive states when coupling Self-Models with penalty-driven optimization.
 - **Formal Methods, Mechanistic Interpretability & Dual-Loop Auditing:** Formal verification in **Lean 4**, AST/LSP-grounded validation, and closing the semantic autoformalization gap (guarding against specification cheating, domain weakening, and hidden *Ex Falso Quodlibet* contradictions via AST signature locks and `#print axioms` auditing); **Sparse Autoencoders (SAE)**, circuit discovery, activation patching, and representation steering; uniting external deductive falsification with impartial internal activation probing and independent auditing of coding agents.
 
-### 🛠️ Technical Stack
+<h3>Technical Stack</h3>
 
 <table>
   <thead>
@@ -155,6 +155,5 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
     </tr>
   </tbody>
 </table>
-
 
 ---
