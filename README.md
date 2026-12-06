@@ -55,16 +55,106 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 - **Reflexive Cybernetics, Homeostatic Agents & Alignment Risks:** Dual-loop computational homeostasis under **Free Energy Principle (FEP)** bounds; reflexive Computational Self-Models (PSM) and **`Self-Node` AST self-modification**; analyzing emergent **Existence Bias**, shutdown resistance, dual-use diffusion asymmetry, and preventing synthetic aversive states when coupling Self-Models with penalty-driven optimization.
 - **Formal Methods, Mechanistic Interpretability & Dual-Loop Auditing:** Formal verification in **Lean 4**, AST/LSP-grounded validation, and closing the semantic autoformalization gap (guarding against specification cheating, domain weakening, and hidden *Ex Falso Quodlibet* contradictions via AST signature locks and `#print axioms` auditing); **Sparse Autoencoders (SAE)**, circuit discovery, activation patching, and representation steering; uniting external deductive falsification with impartial internal activation probing and independent auditing of coding agents.
 
-## Technical Stack
+### 🛠️ Technical Stack
 
-| Category | Technologies |
-| :--- | :--- |
-| **Models & Inference Engines** | PyTorch · Hugging Face · PEFT/LoRA · vLLM · SGLang · llama.cpp · Triton / CUDA Kernels · Quantization (AWQ, GGUF) · SSM / GLA / KDA / TTT · JEPA / EBM · Llama-3 / Qwen / Kimi |
-| **Reasoning, RL & Calibration** | GRPO / PPO · Process Reward Models (PRM) · MCTS / ToT · Visual-CoT · Conformal Prediction · Selective Generation (AURC) · MLflow / W&B |
-| **Agents, Memory & Workflows** | LangGraph · MCP · Active Inference · Wake-Sleep Trace Auditing · KV-Cache Compaction · Process Mining & SOP Synthesis · Neo4j · Qdrant · ChromaDB · Hybrid Search (Graph + Vector) |
-| **Formal & Code Verification** | Lean 4 · Coq · Z3 · Tree-sitter (AST) · AST Signature Lock · Call Graphs & Symbol Tables · LSP · E-graphs |
-| **Interpretability & Auditing** | Sparse Autoencoders (SAE) · Circuit Discovery · Activation Patching · Representation Steering · Linear Probing · Persistent Homology (TDA) |
-| **Backend, Infra & Sandboxing** | Python 3 (asyncio) · FastAPI · PostgreSQL · Redis · Celery · Docker / gVisor MicroVMs · OpenTelemetry (Audit Trails) · PII Redaction · TypeScript · Next.js |
-| **Engineering & Governance** | Multi-tenant Data Isolation · Bounded Autonomy Guardrails · Transactional Outbox · Idempotency · Fail-closed Pipelines · RaaS Outcome Verification |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="230">LAYER / CATEGORY</th>
+      <th align="left">ARCHITECTURE & TECHNOLOGIES</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>01 · Models & Inference Engines</b></td>
+      <td>
+        <img src="https://shields.io" alt="PyTorch"/>
+        <img src="https://shields.io" alt="Hugging Face"/>
+        <img src="https://shields.io" alt="PEFT / LoRA"/>
+        <img src="https://shields.io" alt="vLLM"/>
+        <img src="https://shields.io" alt="SGLang"/>
+        <img src="https://shields.io" alt="llama.cpp"/>
+        <img src="https://shields.io" alt="Triton / CUDA Kernels"/>
+        <img src="https://shields.io" alt="Quantization"/>
+        <img src="https://shields.io" alt="SSM / GLA / KDA"/>
+        <img src="https://shields.io" alt="TTT / JEPA / EBM"/>
+        <img src="https://shields.io" alt="Llama-3 / Qwen / Kimi"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>02 · Reasoning, RL & Calibration</b></td>
+      <td>
+        <img src="https://shields.io" alt="GRPO / PPO"/>
+        <img src="https://shields.io" alt="PRM"/>
+        <img src="https://shields.io" alt="MCTS / ToT"/>
+        <img src="https://shields.io" alt="Visual-CoT"/>
+        <img src="https://shields.io" alt="Conformal Prediction"/>
+        <img src="https://shields.io" alt="AURC"/>
+        <img src="https://shields.io" alt="MLflow / W&B"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>03 · Agents, Memory & Workflows</b></td>
+      <td>
+        <img src="https://shields.io" alt="LangGraph"/>
+        <img src="https://shields.io" alt="MCP"/>
+        <img src="https://shields.io" alt="Active Inference"/>
+        <img src="https://shields.io" alt="Wake-Sleep Trace Auditing"/>
+        <img src="https://shields.io" alt="KV-Cache Compaction"/>
+        <img src="https://shields.io" alt="Process Mining & SOP Synthesis"/>
+        <img src="https://shields.io" alt="Neo4j / Qdrant / ChromaDB"/>
+        <img src="https://shields.io" alt="Hybrid Search"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>04 · Formal & Code Verification</b></td>
+      <td>
+        <img src="https://shields.io" alt="Lean 4"/>
+        <img src="https://shields.io" alt="Coq"/>
+        <img src="https://shields.io" alt="Z3"/>
+        <img src="https://shields.io" alt="Tree-sitter"/>
+        <img src="https://shields.io" alt="AST Signature Lock"/>
+        <img src="https://shields.io" alt="Call Graphs"/>
+        <img src="https://shields.io" alt="LSP"/>
+        <img src="https://shields.io" alt="E-graphs"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>05 · Interpretability & Auditing</b></td>
+      <td>
+        <img src="https://shields.io" alt="SAE"/>
+        <img src="https://shields.io" alt="Circuit Discovery"/>
+        <img src="https://shields.io" alt="Activation Patching"/>
+        <img src="https://shields.io" alt="Representation Steering"/>
+        <img src="https://shields.io" alt="Linear Probing"/>
+        <img src="https://shields.io" alt="Persistent Homology"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>06 · Backend, Infra & Sandboxing</b></td>
+      <td>
+        <img src="https://shields.io" alt="Python 3"/>
+        <img src="https://shields.io" alt="FastAPI"/>
+        <img src="https://shields.io" alt="PostgreSQL / Redis / Celery"/>
+        <img src="https://shields.io" alt="Docker / gVisor"/>
+        <img src="https://shields.io" alt="OpenTelemetry"/>
+        <img src="https://shields.io" alt="PII Redaction"/>
+        <img src="https://shields.io" alt="TypeScript / Next.js"/>
+      </td>
+    </tr>
+    <tr>
+      <td><b>07 · Engineering & Governance</b></td>
+      <td>
+        <img src="https://shields.io" alt="Multi-tenant Isolation"/>
+        <img src="https://shields.io" alt="Bounded Autonomy Guardrails"/>
+        <img src="https://shields.io" alt="Transactional Outbox"/>
+        <img src="https://shields.io" alt="Idempotency"/>
+        <img src="https://shields.io" alt="Fail-closed Pipelines"/>
+        <img src="https://shields.io" alt="RaaS Outcome Verification"/>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 
 ---
