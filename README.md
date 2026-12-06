@@ -55,7 +55,9 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 - **Reflexive Cybernetics, Homeostatic Agents & Alignment Risks:** Dual-loop computational homeostasis under **Free Energy Principle (FEP)** bounds; reflexive Computational Self-Models (PSM) and **`Self-Node` AST self-modification**; analyzing emergent **Existence Bias**, shutdown resistance, dual-use diffusion asymmetry, and preventing synthetic aversive states when coupling Self-Models with penalty-driven optimization.
 - **Formal Methods, Mechanistic Interpretability & Dual-Loop Auditing:** Formal verification in **Lean 4**, AST/LSP-grounded validation, and closing the semantic autoformalization gap (guarding against specification cheating, domain weakening, and hidden *Ex Falso Quodlibet* contradictions via AST signature locks and `#print axioms` auditing); **Sparse Autoencoders (SAE)**, circuit discovery, activation patching, and representation steering; uniting external deductive falsification with impartial internal activation probing and independent auditing of coding agents.
 
-<h3>Technical Stack</h3>
+___
+
+### Technical Stack
 
 <table>
   <thead>
@@ -66,94 +68,47 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
   </thead>
   <tbody>
     <tr>
-      <td><b>01 · Models & Inference Engines</b></td>
+      <td><b><code>01</code> Models & Inference</b></td>
       <td>
-        <img src="https://shields.io" alt="PyTorch"/>
-        <img src="https://shields.io" alt="Hugging Face"/>
-        <img src="https://shields.io" alt="PEFT / LoRA"/>
-        <img src="https://shields.io" alt="vLLM"/>
-        <img src="https://shields.io" alt="SGLang"/>
-        <img src="https://shields.io" alt="llama.cpp"/>
-        <img src="https://shields.io" alt="Triton / CUDA Kernels"/>
-        <img src="https://shields.io" alt="Quantization"/>
-        <img src="https://shields.io" alt="SSM / GLA / KDA"/>
-        <img src="https://shields.io" alt="TTT / JEPA / EBM"/>
-        <img src="https://shields.io" alt="Llama-3 / Qwen / Kimi"/>
+        <code>PyTorch</code> <code>Hugging Face</code> <code>PEFT / LoRA</code> <code>vLLM</code> <code>SGLang</code> <code>llama.cpp</code> <code>Triton / CUDA Kernels</code> <code>Quantization (AWQ, GGUF)</code> <code>SSM / GLA / KDA</code> <code>TTT / JEPA / EBM</code> <code>Llama-3 / Qwen / Kimi</code>
       </td>
     </tr>
     <tr>
-      <td><b>02 · Reasoning, RL & Calibration</b></td>
+      <td><b><code>02</code> Reasoning & Calibration</b></td>
       <td>
-        <img src="https://shields.io" alt="GRPO / PPO"/>
-        <img src="https://shields.io" alt="PRM"/>
-        <img src="https://shields.io" alt="MCTS / ToT"/>
-        <img src="https://shields.io" alt="Visual-CoT"/>
-        <img src="https://shields.io" alt="Conformal Prediction"/>
-        <img src="https://shields.io" alt="AURC"/>
-        <img src="https://shields.io" alt="MLflow / W&B"/>
+        <code>GRPO / PPO</code> <code>Process Reward Models (PRM)</code> <code>MCTS / ToT</code> <code>Visual-CoT</code> <code>Conformal Prediction</code> <code>Selective Generation (AURC)</code> <code>MLflow / W&B</code>
       </td>
     </tr>
     <tr>
-      <td><b>03 · Agents, Memory & Workflows</b></td>
+      <td><b><code>03</code> Agents & Workflows</b></td>
       <td>
-        <img src="https://shields.io" alt="LangGraph"/>
-        <img src="https://shields.io" alt="MCP"/>
-        <img src="https://shields.io" alt="Active Inference"/>
-        <img src="https://shields.io" alt="Wake-Sleep Trace Auditing"/>
-        <img src="https://shields.io" alt="KV-Cache Compaction"/>
-        <img src="https://shields.io" alt="Process Mining & SOP Synthesis"/>
-        <img src="https://shields.io" alt="Neo4j / Qdrant / ChromaDB"/>
-        <img src="https://shields.io" alt="Hybrid Search"/>
+        <code>LangGraph</code> <code>MCP</code> <code>Active Inference</code> <code>Wake-Sleep Trace Auditing</code> <code>KV-Cache Compaction</code> <code>Process Mining & SOP Synthesis</code> <code>Neo4j</code> <code>Qdrant</code> <code>ChromaDB</code> <code>Hybrid Search (Graph + Vector)</code>
       </td>
     </tr>
     <tr>
-      <td><b>04 · Formal & Code Verification</b></td>
+      <td><b><code>04</code> Formal & Code Verification</b></td>
       <td>
-        <img src="https://shields.io" alt="Lean 4"/>
-        <img src="https://shields.io" alt="Coq"/>
-        <img src="https://shields.io" alt="Z3"/>
-        <img src="https://shields.io" alt="Tree-sitter"/>
-        <img src="https://shields.io" alt="AST Signature Lock"/>
-        <img src="https://shields.io" alt="Call Graphs"/>
-        <img src="https://shields.io" alt="LSP"/>
-        <img src="https://shields.io" alt="E-graphs"/>
+        <code>Lean 4</code> <code>Coq</code> <code>Z3</code> <code>Tree-sitter (AST)</code> <code>AST Signature Lock</code> <code>Call Graphs & Symbol Tables</code> <code>LSP</code> <code>E-graphs</code>
       </td>
     </tr>
     <tr>
-      <td><b>05 · Interpretability & Auditing</b></td>
+      <td><b><code>05</code> Interpretability & Auditing</b></td>
       <td>
-        <img src="https://shields.io" alt="SAE"/>
-        <img src="https://shields.io" alt="Circuit Discovery"/>
-        <img src="https://shields.io" alt="Activation Patching"/>
-        <img src="https://shields.io" alt="Representation Steering"/>
-        <img src="https://shields.io" alt="Linear Probing"/>
-        <img src="https://shields.io" alt="Persistent Homology"/>
+        <code>Sparse Autoencoders (SAE)</code> <code>Circuit Discovery</code> <code>Activation Patching</code> <code>Representation Steering</code> <code>Linear Probing</code> <code>Persistent Homology (TDA)</code>
       </td>
     </tr>
     <tr>
-      <td><b>06 · Backend, Infra & Sandboxing</b></td>
+      <td><b><code>06</code> Backend & Sandboxing</b></td>
       <td>
-        <img src="https://shields.io" alt="Python 3"/>
-        <img src="https://shields.io" alt="FastAPI"/>
-        <img src="https://shields.io" alt="PostgreSQL / Redis / Celery"/>
-        <img src="https://shields.io" alt="Docker / gVisor"/>
-        <img src="https://shields.io" alt="OpenTelemetry"/>
-        <img src="https://shields.io" alt="PII Redaction"/>
-        <img src="https://shields.io" alt="TypeScript / Next.js"/>
+        <code>Python 3 (asyncio)</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Celery</code> <code>Docker / gVisor MicroVMs</code> <code>OpenTelemetry (Audit Trails)</code> <code>PII Redaction</code> <code>TypeScript</code> <code>Next.js</code>
       </td>
     </tr>
     <tr>
-      <td><b>07 · Engineering & Governance</b></td>
+      <td><b><code>07</code> Engineering & Governance</b></td>
       <td>
-        <img src="https://shields.io" alt="Multi-tenant Isolation"/>
-        <img src="https://shields.io" alt="Bounded Autonomy Guardrails"/>
-        <img src="https://shields.io" alt="Transactional Outbox"/>
-        <img src="https://shields.io" alt="Idempotency"/>
-        <img src="https://shields.io" alt="Fail-closed Pipelines"/>
-        <img src="https://shields.io" alt="RaaS Outcome Verification"/>
+        <code>Multi-tenant Data Isolation</code> <code>Bounded Autonomy Guardrails</code> <code>Transactional Outbox</code> <code>Idempotency</code> <code>Fail-closed Pipelines</code> <code>RaaS Outcome Verification</code>
       </td>
     </tr>
   </tbody>
 </table>
 
----
