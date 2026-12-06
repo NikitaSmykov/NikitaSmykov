@@ -5,29 +5,6 @@
 <img width="1536" height="1024" alt="IMG_20261206_135257_797" src="https://github.com/user-attachments/assets/85734310-936b-4eef-af78-c87b3be49c51" />
 
 
-<p align="center">
-
-
-<p>
-  My primary goal is <b>universal abundance of Intelligence</b>—accessible for solving challenges from everyday tasks to fundamental problems in science, medicine, and society. As Demis Hassabis put it: <i>"Solve intelligence, and then use that to solve everything else."</i>
-</p>
-
-<h4> Industry Bottlenecks & My Engineering Response</h4>
-<ul>
-  <li><b>Beyond Scaling & Hype:</b> Statistical compression alone does not yield AGI, consciousness, or safe autonomy. Long context windows (<i>Needle-in-a-Haystack</i>) still suffer from hallucinations, goal-setting failure, and a 20–25% accuracy drop under prompt rephrasing.</li>
-  <li><b>Architectural & Hardware Walls:</b> Autonomous agents hit <b>The Compaction Cliff</b> (47–55% constraint loss), <b>Cross-File State Drift</b>, <b>Latent Overthinking</b>, and the <b>HBM3e KV-cache wall</b>. I address these via adaptive halting controllers (<b>LoCo / TaH</b>) and non-monotonic state consolidation (<b>MRC-SSC</b>).</li>
-  <li><b>Code Comprehension & Dual-Loop Auditing:</b> When 40–50% of code is AI-generated, probabilistic bugs cannot be fixed with probabilistic guessing. I rely on <b>AST signature locks</b>, formal verification in <b>Lean 4</b>, Popperian falsification, and internal activation probing (<b>SAE</b>).</li>
-  <li><b>Beyond KYA & Organizational Distillation:</b> Basic agent identity (<b>KYA</b>) is insufficient at machine speeds. I build millisecond-level <b>cryptographic authority verification</b> within <b>Bounded Autonomy</b>, paired with <b>Process Mining</b>, <b>SOP Synthesis</b>, and <b>Results-as-a-Service (RaaS)</b> pipelines.</li>
-</ul>
-
-<h4> Applied Ecosystems (Grounded in <a href="#research-interests">Research Interests</a>)</h4>
-<ul>
-  <li><b>Clinical Consiliums:</b> Multi-agent systems delivering evidence-backed second opinions on <b>NEJM-level</b> diagnostic cases for underserved regions.</li>
-  <li><b>DeSci / DePIN & Formal Proofs:</b> Agent swarms verifying math, quantum computing, and biophysics theorems in <b>Lean 4</b> (Apache 2.0), decomposing monolithic proofs into 10–30 line micro-lemmas to bypass the <b>Terence Tao barrier</b>.</li>
-  <li><b>Civic & Smart City Agents:</b> Autonomous assistants guiding citizens through 24/7 public services, healthcare, education, and real-time urban risk monitoring.</li>
-  <li><b>Enterprise Workflow Intelligence:</b> Full-stack agent platform (Workflow Engine, skill marketplace, memory) converting reasoning trajectories and execution traces into clean datasets for <b>RLVR / RLCEF</b>.</li>
-</ul>
-
 ---
 
 ## 🔬 Research Interests
