@@ -6,7 +6,9 @@
 
 
 <p>
-  My primary goal is <b>universal abundance of Intelligence</b>, accessible for solving challenges ranging from everyday tasks to complex problems in science, medicine, and society. I share Demis Hassabis's fundamental principle: <i>"Solve intelligence, and then use that to solve everything else."</i>
+ 
+  
+My primary goal is <b>universal abundance of Intelligence</b>, accessible for solving challenges ranging from everyday tasks to complex problems in science, medicine, and society. I share Demis Hassabis's fundamental principle: <i>"Solve intelligence, and then use that to solve everything else."</i>
 </p>
 
 <p>
