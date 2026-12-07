@@ -1,0 +1,16 @@
+{
+  "type": "gitblock",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#24292f",
+  "strongColor": "#c26b4e",
+  "weakColor": "#57606a",
+  "radarColor": "#c26b4e",
+  "growingAnimation": false,
+  "contribColors": [
+    "#f4f3ef",
+    "#f3e5de",
+    "#d49078",
+    "#c26b4e",
+    "#23272a"
+  ]
+}
