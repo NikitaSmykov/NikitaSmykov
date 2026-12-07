@@ -53,58 +53,15 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 
 ___
 
-### Technical Stack
+### 🟧 TECHNICAL STACK & INFRASTRUCTURE
+> *Core Frameworks, Formal Verification Toolchains, and Deterministic Runtime Environment*
 
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="230">LAYER / CATEGORY</th>
-      <th align="left">ARCHITECTURE & TECHNOLOGIES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b><code>01</code> Models & Inference</b></td>
-      <td>
-        <code>PyTorch</code> <code>Hugging Face</code> <code>PEFT / LoRA</code> <code>vLLM</code> <code>SGLang</code> <code>llama.cpp</code> <code>Triton / CUDA Kernels</code> <code>Quantization (AWQ, GGUF)</code> <code>SSM / GLA / KDA</code> <code>TTT / JEPA / EBM</code> <code>Llama-3 / Qwen / Kimi</code>
-      </td>
-    </tr>
-    <tr>
-      <td><b><code>02</code> Reasoning & Calibration</b></td>
-      <td>
-        <code>GRPO / PPO</code> <code>Process Reward Models (PRM)</code> <code>MCTS / ToT</code> <code>Visual-CoT</code> <code>Conformal Prediction</code> <code>Selective Generation (AURC)</code> <code>MLflow / W&B</code>
-      </td>
-    </tr>
-    <tr>
-      <td><b><code>03</code> Agents & Workflows</b></td>
-      <td>
-        <code>LangGraph</code> <code>MCP</code> <code>Active Inference</code> <code>Wake-Sleep Trace Auditing</code> <code>KV-Cache Compaction</code> <code>Process Mining & SOP Synthesis</code> <code>Neo4j</code> <code>Qdrant</code> <code>ChromaDB</code> <code>Hybrid Search (Graph + Vector)</code>
-      </td>
-    </tr>
-    <tr>
-      <td><b><code>04</code> Formal & Code Verification</b></td>
-      <td>
-        <code>Lean 4</code> <code>Coq</code> <code>Z3</code> <code>Tree-sitter (AST)</code> <code>AST Signature Lock</code> <code>Call Graphs & Symbol Tables</code> <code>LSP</code> <code>E-graphs</code>
-      </td>
-    </tr>
-    <tr>
-      <td><b><code>05</code> Interpretability & Auditing</b></td>
-      <td>
-        <code>Sparse Autoencoders (SAE)</code> <code>Circuit Discovery</code> <code>Activation Patching</code> <code>Representation Steering</code> <code>Linear Probing</code> <code>Persistent Homology (TDA)</code>
-      </td>
-    </tr>
-    <tr>
-      <td><b><code>06</code> Backend & Sandboxing</b></td>
-      <td>
-        <code>Python 3 (asyncio)</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Celery</code> <code>Docker / gVisor MicroVMs</code> <code>OpenTelemetry (Audit Trails)</code> <code>PII Redaction</code> <code>TypeScript</code> <code>Next.js</code>
-      </td>
-    </tr>
-    <tr>
-      <td><b><code>07</code> Engineering & Governance</b></td>
-      <td>
-        <code>Multi-tenant Data Isolation</code> <code>Bounded Autonomy Guardrails</code> <code>Transactional Outbox</code> <code>Idempotency</code> <code>Fail-closed Pipelines</code> <code>RaaS Outcome Verification</code>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
+| LAYER / CATEGORY | ARCHITECTURE & TECHNOLOGIES |
+| :--- | :--- |
+| **`01`** **Models & Inference** | ![PyTorch](https://shields.io) ![Hugging Face](https://shields.io) ![PEFT / LoRA](https://shields.io) ![vLLM](https://shields.io) ![SGLang](https://shields.io) ![llama.cpp](https://shields.io) ![Triton / CUDA](https://shields.io) ![Quantization](https://shields.io) ![SSM](https://shields.io) ![TTT](https://shields.io) ![Models](https://shields.io) |
+| **`02`** **Reasoning & Calibration** | ![GRPO](https://shields.io) ![PRM](https://shields.io) ![MCTS](https://shields.io) ![Visual-CoT](https://shields.io) ![Conformal](https://shields.io) ![AURC](https://shields.io) ![MLflow](https://shields.io) |
+| **`03`** **Agents & Workflows** | ![LangGraph](https://shields.io) ![MCP](https://shields.io) ![Active Inference](https://shields.io) ![Wake-Sleep](https://shields.io) ![KV-Cache](https://shields.io) ![Process Mining](https://shields.io) ![Neo4j](https://shields.io) ![Qdrant](https://shields.io) ![ChromaDB](https://shields.io) ![Hybrid Search](https://shields.io) |
+| **`04`** **Formal & Code Verification** *(Focal)* | ![Lean 4](https://shields.io) ![Coq](https://shields.io) ![Z3](https://shields.io) ![Tree-sitter](https://shields.io) ![AST Lock](https://shields.io) ![Call Graphs](https://shields.io) ![LSP](https://shields.io) ![E-graphs](https://shields.io) |
+| **`05`** **Interpretability & Auditing** | ![SAE](https://shields.io) ![Circuit Discovery](https://shields.io) ![Activation Patching](https://shields.io) ![Steering](https://shields.io) ![Linear Probing](https://shields.io) ![TDA](https://shields.io) |
+| **`06`** **Backend & Sandboxing** | ![Python](https://shields.io) ![FastAPI](https://shields.io) ![PostgreSQL](https://shields.io) ![Redis](https://shields.io) ![Celery](https://shields.io) ![gVisor](https://shields.io) ![OpenTelemetry](https://shields.io) ![PII](https://shields.io) ![TypeScript](https://shields.io) ![Next.js](https://shields.io) |
+| **`07`** **Engineering & Governance** | ![Isolation](https://shields.io) ![Guardrails](https://shields.io) ![Outbox](https://shields.io) ![Idempotency](https://shields.io) ![Fail-Closed](https://shields.io) ![RaaS](https://shields.io) |
