@@ -25,6 +25,9 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 </ul>
 
 <p>
+
+
+  
   Despite this, we must overcome these limitations and challenges—which is directly reflected in my academic agenda (see <a href="#research-interests">Research Interests</a>)—and I focus on building a trustworthy, efficient, and collaborative agent ecosystem to modernize enterprise management, healthcare, public administration, and urban environments:
 </p>
 
