@@ -1,5 +1,5 @@
 {
-  "type": "gitblock",
+  "type": "normal",
   "backgroundColor": "#ffffff",
   "foregroundColor": "#24292f",
   "strongColor": "#c26b4e",
@@ -11,6 +11,6 @@
     "#f3e5de",
     "#d49078",
     "#c26b4e",
-    "#23272a"
+    "#7a341e"
   ]
 }
