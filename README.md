@@ -26,7 +26,7 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 
 <p>
 
-<img width="1280" height="400" alt="engineering-bottlenecks" src="https://github.com/user-attachments/assets/94aa035f-345d-44f7-ac29-65291c4f09b1" />
+<img width="1280" height="400" alt="engineering-bottlenecks" src="https://github.com/user-attachments/assets/94aa035f-345d-44f7-ac29-65291c4f09b1"/>
 
   
   Despite this, we must overcome these limitations and challenges—which is directly reflected in my academic agenda (see <a href="#research-interests">Research Interests</a>)—and I focus on building a trustworthy, efficient, and collaborative agent ecosystem to modernize enterprise management, healthcare, public administration, and urban environments:
