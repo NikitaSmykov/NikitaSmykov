@@ -1,4 +1,4 @@
-**AI Systems Engineer · Researcher · Founder**
+**AI Systems Engineer · Researcher **
 
 > Building deterministically verifiable AI systems and bounded-autonomy agent ecosystems — bridging formal mathematics, hardware physics, and ROI-driven enterprise and public-sector transformation.
 
