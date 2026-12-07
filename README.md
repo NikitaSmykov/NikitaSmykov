@@ -39,10 +39,7 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 </p>
 
 ---
-<img width="1280" height="143" alt="5816694730786542304" src="https://github.com/user-attachments/assets/de98a5f7-b7d7-4137-8f07-aef0ca30c220" />
-
-## 🔬 Research Interests
-*The fundamental theoretical, cognitive, and hardware-level agenda underpinning my engineering work.*
+<img width="1280" height="160" alt="5816694730786542306" src="https://github.com/user-attachments/assets/6e5fbcae-b0a3-4338-b2c7-41f83bdd6963" />
 
 - **System 2 Reasoning, Multimodal Imagination & Epistemic Verification:** Breaking the limits of purely textual Chain-of-Thought (where linear language bottlenecks spatial/physical state tracking) via **Visual Chain-of-Thought (Visual-CoT)** and intermediate structural sketching (**MIRA**); scaling inference-time compute (MCTS / ToT) beyond RLVR pattern exploitation via state-invariance regularization and branch orthogonalization; building **World-Model Grounded counterfactual PRMs** for non-formal domains; embedding **Popperian falsification loops** to actively refute intermediate hypotheses instead of rationalizing first guesses; mitigating **Latent Overthinking** in looped architectures via warp-friendly adaptive halting controllers (**LoCo / TaH**) and periodic symbolic distillation.
 - **Hardware Limits of System 2 & Continuous-Discrete Seams:** Addressing the **substrate asymmetry** between dense GEMM latent navigators and pointer-chasing symbolic verifiers (AST traversal, type unification, MFU < 1% on von Neumann GPUs); overcoming the **ADC/DAC & PCIe conversion wall** (up to 85% energy overhead on analog CIM / photonic accelerators during step-by-step discrete verification) and non-differentiable branching seams (`if/else` variance explosion); breaking the HBM3e bandwidth wall (M_KV > M_weights) and O(B × L) KV-cache explosion via **MRC-SSC non-monotonic state consolidation** (O(1) **GLA / SSM** states), entropy-gated KV routing, and zero-copy backtracking.
