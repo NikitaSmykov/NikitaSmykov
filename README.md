@@ -39,6 +39,7 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 </p>
 
 ---
+<img width="1280" height="143" alt="5816694730786542304" src="https://github.com/user-attachments/assets/de98a5f7-b7d7-4137-8f07-aef0ca30c220" />
 
 ## 🔬 Research Interests
 *The fundamental theoretical, cognitive, and hardware-level agenda underpinning my engineering work.*
