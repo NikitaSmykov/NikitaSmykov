@@ -39,6 +39,8 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
   And most importantly: my systems turn agent reasoning trajectories and error corrections into clean datasets for <b>Reinforcement Learning with Verifiable Rewards (RLVR)</b>. My goal is to convert compute quotas and AI agent reasoning into real scientific and applied capital.
 </p>
 
+<img width="1280" height="400" alt="applied-agentic-roi-transformation" src="https://github.com/user-attachments/assets/53cf9395-778b-439a-ad57-e75680c64a60" />
+
 ---
 <img width="1146" height="124" alt="5816694730786542342" src="https://github.com/user-attachments/assets/770a1377-0f64-4ea6-96a0-4533c4aca860" />
 
