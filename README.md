@@ -53,16 +53,6 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 
 ___
 
-### 🟧 TECHNICAL STACK & INFRASTRUCTURE
-> *Core Frameworks, Formal Verification Toolchains, and Deterministic Runtime Environment*
+<img width="1141" height="798" alt="5816694730786542315" src="https://github.com/user-attachments/assets/3b553b88-c822-48d6-8526-673586057c51" />
 
-| LAYER / CATEGORY | ARCHITECTURE & TECHNOLOGIES |
-| :--- | :--- |
-| **`01`** **Models & Inference** | `PyTorch` `Hugging Face` `PEFT / LoRA` `vLLM` `SGLang` `llama.cpp` `Triton / CUDA Kernels` `Quantization (AWQ, GGUF)` `SSM / GLA / KDA` `TTT / JEPA / EBM` `Llama-3 / Qwen / Kimi` |
-| **`02`** **Reasoning & Calibration** | `GRPO / PPO` `Process Reward Models (PRM)` `MCTS / ToT` `Visual-CoT` `Conformal Prediction` `Selective Generation (AURC)` `MLflow / W&B` |
-| **`03`** **Agents & Workflows** | `LangGraph` `MCP` `Active Inference` `Wake-Sleep Trace Auditing` `KV-Cache Compaction` `Process Mining & SOP Synthesis` `Neo4j` `Qdrant` `ChromaDB` `Hybrid Search (Graph + Vector)` |
-| **🟧 `04`** **Formal & Code Verification** *(Focal)* | **`Lean 4`** **`Coq`** **`Z3`** **`Tree-sitter (AST)`** **`AST Signature Lock`** **`Call Graphs & Symbol Tables`** **`LSP`** **`E-graphs`** |
-| **`05`** **Interpretability & Auditing** | `Sparse Autoencoders (SAE)` `Circuit Discovery` `Activation Patching` `Representation Steering` `Linear Probing` `Persistent Homology (TDA)` |
-| **`06`** **Backend & Sandboxing** | `Python 3 (AsyncIO)` `FastAPI` `PostgreSQL` `Redis` `Celery` `Docker / gVisor MicroVMs` `OpenTelemetry (Audit Trails)` `PII Redaction` `TypeScript` `Next.js` |
-| **`07`** **Engineering & Governance** | `Multi-tenant Data Isolation` `Bounded Autonomy Guardrails` `Transactional Outbox` `Idempotency` `Fail-Closed Pipelines` `RaaS Outcome Verification` |
 
