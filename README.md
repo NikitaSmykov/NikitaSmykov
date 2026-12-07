@@ -56,8 +56,3 @@ ___
 
 <img width="1141" height="781" alt="5816694730786542358" src="https://github.com/user-attachments/assets/e0153472-6a67-4c20-b355-0911c93b45ab" />
 
-<img width="1137" height="774" alt="5816694730786542359" src="https://github.com/user-attachments/assets/03d0fa62-49e0-41b4-a00a-cac97c9627ec" />
-
-
-
-
