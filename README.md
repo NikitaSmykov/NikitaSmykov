@@ -53,6 +53,5 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 
 ___
 
-<img width="1141" height="798" alt="5816694730786542315" src="https://github.com/user-attachments/assets/3b553b88-c822-48d6-8526-673586057c51" />
-
+<img width="1140" height="801" alt="5816694730786542323" src="https://github.com/user-attachments/assets/9a4fee37-8936-4df6-8ba6-8cb93b5282ea" />
 
