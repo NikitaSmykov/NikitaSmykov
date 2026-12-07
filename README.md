@@ -1,4 +1,5 @@
-AI Systems Engineer · Researcher 
+<img width="1139" height="60" alt="5816863063439774779" src="https://github.com/user-attachments/assets/4de7e375-fd78-48c0-8d51-622f73669f66"/>
+
 
 > Building deterministically verifiable AI systems and bounded-autonomy agent ecosystems — bridging formal mathematics, hardware physics, and ROI-driven enterprise and public-sector transformation.
 
