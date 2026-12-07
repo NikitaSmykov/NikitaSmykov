@@ -56,3 +56,6 @@ ___
 
 <img width="1141" height="781" alt="5816694730786542358" src="https://github.com/user-attachments/assets/e0153472-6a67-4c20-b355-0911c93b45ab"/>
 
+![3D Contributions](./profile-3d-contrib/profile-customize.svg)
+
+
