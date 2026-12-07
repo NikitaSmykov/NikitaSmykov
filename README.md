@@ -58,10 +58,11 @@ ___
 
 | LAYER / CATEGORY | ARCHITECTURE & TECHNOLOGIES |
 | :--- | :--- |
-| **`01`** **Models & Inference** | ![PyTorch](https://shields.io) ![Hugging Face](https://shields.io) ![PEFT / LoRA](https://shields.io) ![vLLM](https://shields.io) ![SGLang](https://shields.io) ![llama.cpp](https://shields.io) ![Triton / CUDA](https://shields.io) ![Quantization](https://shields.io) ![SSM](https://shields.io) ![TTT](https://shields.io) ![Models](https://shields.io) |
-| **`02`** **Reasoning & Calibration** | ![GRPO](https://shields.io) ![PRM](https://shields.io) ![MCTS](https://shields.io) ![Visual-CoT](https://shields.io) ![Conformal](https://shields.io) ![AURC](https://shields.io) ![MLflow](https://shields.io) |
-| **`03`** **Agents & Workflows** | ![LangGraph](https://shields.io) ![MCP](https://shields.io) ![Active Inference](https://shields.io) ![Wake-Sleep](https://shields.io) ![KV-Cache](https://shields.io) ![Process Mining](https://shields.io) ![Neo4j](https://shields.io) ![Qdrant](https://shields.io) ![ChromaDB](https://shields.io) ![Hybrid Search](https://shields.io) |
-| **`04`** **Formal & Code Verification** *(Focal)* | ![Lean 4](https://shields.io) ![Coq](https://shields.io) ![Z3](https://shields.io) ![Tree-sitter](https://shields.io) ![AST Lock](https://shields.io) ![Call Graphs](https://shields.io) ![LSP](https://shields.io) ![E-graphs](https://shields.io) |
-| **`05`** **Interpretability & Auditing** | ![SAE](https://shields.io) ![Circuit Discovery](https://shields.io) ![Activation Patching](https://shields.io) ![Steering](https://shields.io) ![Linear Probing](https://shields.io) ![TDA](https://shields.io) |
-| **`06`** **Backend & Sandboxing** | ![Python](https://shields.io) ![FastAPI](https://shields.io) ![PostgreSQL](https://shields.io) ![Redis](https://shields.io) ![Celery](https://shields.io) ![gVisor](https://shields.io) ![OpenTelemetry](https://shields.io) ![PII](https://shields.io) ![TypeScript](https://shields.io) ![Next.js](https://shields.io) |
-| **`07`** **Engineering & Governance** | ![Isolation](https://shields.io) ![Guardrails](https://shields.io) ![Outbox](https://shields.io) ![Idempotency](https://shields.io) ![Fail-Closed](https://shields.io) ![RaaS](https://shields.io) |
+| **`01`** **Models & Inference** | `PyTorch` `Hugging Face` `PEFT / LoRA` `vLLM` `SGLang` `llama.cpp` `Triton / CUDA Kernels` `Quantization (AWQ, GGUF)` `SSM / GLA / KDA` `TTT / JEPA / EBM` `Llama-3 / Qwen / Kimi` |
+| **`02`** **Reasoning & Calibration** | `GRPO / PPO` `Process Reward Models (PRM)` `MCTS / ToT` `Visual-CoT` `Conformal Prediction` `Selective Generation (AURC)` `MLflow / W&B` |
+| **`03`** **Agents & Workflows** | `LangGraph` `MCP` `Active Inference` `Wake-Sleep Trace Auditing` `KV-Cache Compaction` `Process Mining & SOP Synthesis` `Neo4j` `Qdrant` `ChromaDB` `Hybrid Search (Graph + Vector)` |
+| **🟧 `04`** **Formal & Code Verification** *(Focal)* | **`Lean 4`** **`Coq`** **`Z3`** **`Tree-sitter (AST)`** **`AST Signature Lock`** **`Call Graphs & Symbol Tables`** **`LSP`** **`E-graphs`** |
+| **`05`** **Interpretability & Auditing** | `Sparse Autoencoders (SAE)` `Circuit Discovery` `Activation Patching` `Representation Steering` `Linear Probing` `Persistent Homology (TDA)` |
+| **`06`** **Backend & Sandboxing** | `Python 3 (AsyncIO)` `FastAPI` `PostgreSQL` `Redis` `Celery` `Docker / gVisor MicroVMs` `OpenTelemetry (Audit Trails)` `PII Redaction` `TypeScript` `Next.js` |
+| **`07`** **Engineering & Governance** | `Multi-tenant Data Isolation` `Bounded Autonomy Guardrails` `Transactional Outbox` `Idempotency` `Fail-Closed Pipelines` `RaaS Outcome Verification` |
+
