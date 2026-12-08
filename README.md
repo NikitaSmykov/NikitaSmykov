@@ -45,6 +45,9 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
 
 <img width="1280" height="400" alt="roi-driven-workflow-transformation-white" src="https://github.com/user-attachments/assets/e8254333-c939-4e90-87da-3765af719c35"/>
 
+- **Automated Business Rule Verification, SMT Solvers & Neuro-Symbolic Compliance:** Bridging the gap between heavy interactive theorem proving (**Lean 4**) and sub-millisecond production verification of operational business logic, agent skills, and regulatory SLA constraints via **SMT solvers (Z3 / CVC5)** over linear arithmetic, strings, and bit-vectors; automating **Unsat Core** extraction and counterexample synthesis to detect logical deadlocks, conflicting policy definitions, and authorization loopholes prior to agent deployment; engineering deterministic neuro-symbolic compliance pipelines (**LLM-to-SMT-LIB2** translation with AST-grounded validation) to eliminate probabilistic hallucinations in enterprise workflow execution.
+
+
 ---
 <img width="1146" height="124" alt="5816694730786542342" src="https://github.com/user-attachments/assets/770a1377-0f64-4ea6-96a0-4533c4aca860" />
 
