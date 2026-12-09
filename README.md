@@ -3,7 +3,7 @@
 
 > Building deterministically verifiable AI systems and bounded-autonomy agent ecosystems — bridging formal mathematics, hardware physics, and ROI-driven enterprise and public-sector transformation.
 
-<img width="1536" height="1024" alt="Архитектура проверяемых агентных систем" src="https://github.com/user-attachments/assets/faa0bb8d-a830-4236-8706-5b8439a90e02" />
+
 
   
 My primary goal is <b>universal abundance of Intelligence</b>, accessible for solving challenges ranging from everyday tasks to complex problems in science, medicine, and society. I share Demis Hassabis's fundamental principle: <i>"Solve intelligence, and then use that to solve everything else."</i>
