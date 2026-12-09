@@ -3,9 +3,8 @@
 
 > Building deterministically verifiable AI systems and bounded-autonomy agent ecosystems — bridging formal mathematics, hardware physics, and ROI-driven enterprise and public-sector transformation.
 
+<img width="1280" height="400" alt="roi-driven-workflow-transformation-white(1)" src="https://github.com/user-attachments/assets/0fe705b6-34f4-44dd-afd5-de00f69332a9"/>
 
-
-  
 My primary goal is <b>universal abundance of Intelligence</b>, accessible for solving challenges ranging from everyday tasks to complex problems in science, medicine, and society. I share Demis Hassabis's fundamental principle: <i>"Solve intelligence, and then use that to solve everything else."</i>
 </p>
 
