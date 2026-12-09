@@ -42,8 +42,6 @@ My primary goal is <b>universal abundance of Intelligence</b>, accessible for so
   And most importantly: my systems turn agent reasoning trajectories and error corrections into clean datasets for <b>Reinforcement Learning with Verifiable Rewards (RLVR)</b>. My goal is to convert compute quotas and AI agent reasoning into real scientific and applied capital.
 </p>
 
-<img width="1280" height="400" alt="roi-driven-workflow-transformation-white" src="https://github.com/user-attachments/assets/e8254333-c939-4e90-87da-3765af719c35"/>
-
 <li><b>Automated Business Rule Verification, SMT Solvers & Neuro-Symbolic Compliance: Instead of relying on probabilistic guessing for critical enterprise operations, I integrate multi-agent systems with formal verification frameworks (Lean 4) and SMT Solvers (Z3) to strictly validate business regulations, financial formulas, and compliance protocols. By leveraging neuro-symbolic architectures, I ensure that extracted data is routed into deterministic, verifiable math engines (similar to auditable spreadsheets) rather than black-box generations. To overcome LLM context degradation on complex enterprise constraints (the Terence Tao barrier), I orchestrate agents to decompose monolithic regulatory frameworks into isolated, logically verifiable micro-lemmas. This approach directly translates raw compute into mathematically guaranteed accuracy, protecting enterprise capital from hallucinated liabilities and driving measurable ROI.</li>
 
 ---
