@@ -1,4 +1,4 @@
-<img width="1139" height="60" alt="5816863063439774779" src="https://github.com/user-attachments/assets/4de7e375-fd78-48c0-8d51-622f73669f66"/> 
+AI Systems Engineer · Researcher
 
 ---
 <img width="1146" height="124" alt="5816694730786542342" src="https://github.com/user-attachments/assets/770a1377-0f64-4ea6-96a0-4533c4aca860" />
